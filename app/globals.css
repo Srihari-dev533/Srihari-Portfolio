@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Inter:wght@400;600&display=swap');
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#0B0B0B;--fg:#F2EFEA;--line:#3a1b1d}
+.light{--bg:#FAF8F5;--fg:#141212;--line:#e3cfd0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{@apply bg-bg text-fg font-body}
+h2{@apply font-head text-3xl mb-6}
+:focus-visible{outline:2px solid #C8141E;outline-offset:3px}
+.sec{@apply border-t border-line px-5 py-12 md:px-10}
+.btn{@apply border border-red px-4 py-2 transition-colors hover:bg-red hover:text-white}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
