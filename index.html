@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Srihari | Web Developer</title>
+<meta name="claude:search" content="Animated web developer portfolio of Bheemavarapu Srihari. Navy and purple style with dark and light themes, an animated code card, skills, projects, experience and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Fira+Code&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050a1f;--alt:#0a1029;--card:#0f1634;--ink:#f4f5ff;--mute:#a6acca;--line:#232c56;--a:#8b6cf6;--b:#4f6bf5;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=light]{--bg:#fff;--alt:#f3f4fd;--card:#fff;--ink:#10142b;--mute:#555c7d;--line:#dde0f3;--a:#6741e0;--b:#3450d8;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:14px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit;text-decoration:none}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+section{padding:52px 0}
+.alt{background:var(--alt)}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.2;font-weight:800;margin:14px 0}
+h2{font-size:26px;line-height:1.3;margin:8px 0 22px}
+.tag{color:var(--a);font-weight:700;font-size:13px}
+.m{color:var(--mute)}
+.g{background:linear-gradient(90deg,var(--a),var(--b),var(--a));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 5s linear infinite}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:16px;padding-bottom:16px}
+nav div{display:flex;gap:22px;align-items:center}
+.btn,button{display:inline-block;border:1px solid var(--a);border-radius:6px;padding:10px 20px;font:500 13px Inter,sans-serif;background:none;color:var(--ink);cursor:pointer;transition:transform .25s,box-shadow .25s}
+.fill{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-color:transparent}
+.btn:hover,button:hover{transform:translateY(-3px);box-shadow:0 10px 26px #8b6cf666}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;align-items:center}
+.enter{animation:up .9s both}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tech span{padding:7px 12px;border-radius:7px;background:var(--card);border:1px solid var(--line);font-weight:700;animation:float 3s ease-in-out infinite}
+.tech span:nth-child(even){animation-delay:-1.5s}
+.art{position:relative;min-height:380px}
+.art .orb{position:absolute;width:290px;height:290px;border-radius:50%;left:4%;top:10px;background:linear-gradient(160deg,var(--a),#1c1a5c 85%);box-shadow:0 0 90px #8b6cf655;display:grid;place-items:center;color:#fff;font-size:90px;font-weight:800;animation:float 6s ease-in-out infinite}
+.code{position:absolute;right:0;bottom:0;width:min(290px,100%);background:#0b1026;color:#e6e8ff;border:1px solid #2a3364;border-radius:10px;padding:16px;font:12px/1.8 'Fira Code',monospace;white-space:pre-wrap;min-height:205px;box-shadow:0 20px 50px #0008}
+.code::after{content:"▍";color:var(--a);animation:blink 1s step-end infinite}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-7px);border-color:var(--a)}
+.stats b{font-size:26px;display:block}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.skill{margin-bottom:16px}
+.skill p{display:flex;justify-content:space-between;margin-bottom:5px}
+.skill p span{color:var(--mute);font-size:12px}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--v);background:linear-gradient(90deg,var(--a),var(--b));transform:scaleX(0);transform-origin:left;transition:transform 1.3s .2s}
+.on .bar i{transform:scaleX(1)}
+.shot{height:auto;width:100%;display:block;background:#10163a;border-radius:6px;margin-bottom:14px}
+.flow{stroke-dasharray:6 8;animation:dash 1.4s linear infinite}
+.links a{display:block;padding:8px 0;overflow-wrap:anywhere}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.js .rv.on{opacity:1;transform:none}
+@keyframes flow{to{background-position:200%}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-28}}
+@media(max-width:720px){nav .hide{display:none}.art .orb{width:220px;height:220px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.bar i{transform:none}}
+@keyframes pulse{50%{opacity:.35}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+</style>
+</head>
+<body>
+<nav class="w"><b style="font-size:18px"><span class="g">&lt;/&gt;</span> Srihari</b>
+<div><a class="hide" href="#about">About</a><a class="hide" href="#skills">Skills</a><a class="hide" href="#projects">Projects</a><a class="hide" href="#contact">Contact</a><button id="theme">Light theme</button><a class="btn fill" href="#contact">Hire me ↗</a></div></nav>
+
+<header><section class="w two">
+<div class="enter"><p class="tag">I’m a web developer</p>
+<h1>Hi, I’m <span class="g">Srihari</span><br>I build things for the web.</h1>
+<p class="m">I build full-stack web applications with JavaScript, Node.js, Express and PostgreSQL, and test their APIs to keep them reliable.</p>
+<div class="row"><a class="btn fill" href="#projects">View my work ↗</a><a class="btn" href="#contact">Contact me</a></div>
+<p class="m" style="margin-top:28px">Technologies I work with</p>
+<div class="row tech" style="margin-top:8px"><span>HTML</span><span>CSS</span><span>JS</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Git</span></div></div>
+<div class="art enter"><div class="orb">BS</div><pre class="code" id="code" aria-label="Developer details"></pre></div>
+</section></header>
+
+<section class="alt" id="about"><div class="w two">
+<div class="rv"><p class="tag">About me</p><h2>I’m passionate about building reliable web applications</h2>
+<p class="m">I’m a B.Tech CSE (CGPA 6.7) student at Manav Rachna, Faridabad, graduating in 2027. I’m looking for opportunities in web development and QA automation.</p></div>
+<div class="stats rv"><p class="card"><b>2</b>Internships</p><p class="card"><b>3</b>Featured projects</p><p class="card"><b>2</b>Research papers</p><p class="card"><b>6.7</b>B.Tech CGPA</p></div></div></section>
+
+<section class="w" id="skills"><p class="tag">My skills</p><h2>Technologies I use</h2>
+<p class="m" style="margin:-12px 0 20px">Share of my 3 featured projects that use each skill.</p>
+<div class="g3 rv" id="bars"></div>
+<p class="m">Also: Pandas, Scikit-learn, DSA, OOP, DBMS, operating systems, Git, GitHub, Postman, VS Code and Google Colab.</p></section>
+
+<section class="alt" id="projects"><div class="w"><p class="tag">Featured projects</p><h2>Some of my recent work</h2>
+<div class="g3">
+<article class="card rv"><svg class="shot" viewBox="0 0 300 170" role="img" aria-label="Illustration: Multi-vendor marketplace"><rect x="0" y="0" width="300" height="170" rx="8" fill="#10163a"/><rect x="0" y="0" width="300" height="20" rx="0" fill="#1b2355"/><circle cx="10" cy="10" r="2.5" fill="#ff5f57"/><circle cx="19" cy="10" r="2.5" fill="#febc2e"/><circle cx="28" cy="10" r="2.5" fill="#28c840"/><text x="44" y="13" font-size="8" fill="#c9ceff" font-family="Inter,sans-serif">Multi-vendor marketplace</text><rect x="8" y="27" width="200" height="14" rx="7" fill="#232c66"/><text x="16" y="37" font-size="7" fill="#8f97cc" font-family="Inter,sans-serif">Search products</text><rect x="216" y="27" width="76" height="14" rx="7" fill="#7c5cf0"/><text x="236" y="37" font-size="8" fill="#fff" font-family="Inter,sans-serif">Cart</text><rect x="8" y="48" width="90" height="100" rx="6" fill="#1b2355"/><rect x="14" y="54" width="78" height="52" rx="4" fill="#8b6cf6"/><text x="15" y="119" font-size="8" fill="#fff" font-family="Inter,sans-serif">Headphones</text><rect x="15" y="125" width="36" height="4" rx="2" fill="#4a548f"/><rect x="15" y="133" width="76" height="11" rx="5" fill="#4f6bf5"/><text x="34" y="141" font-size="6.5" fill="#fff" font-family="Inter,sans-serif">Add to cart</text><rect x="104" y="48" width="90" height="100" rx="6" fill="#1b2355"/><rect x="110" y="54" width="78" height="52" rx="4" fill="#4f8bf5"/><text x="111" y="119" font-size="8" fill="#fff" font-family="Inter,sans-serif">Sneakers</text><rect x="111" y="125" width="36" height="4" rx="2" fill="#4a548f"/><rect x="111" y="133" width="76" height="11" rx="5" fill="#4f6bf5"/><text x="130" y="141" font-size="6.5" fill="#fff" font-family="Inter,sans-serif">Add to cart</text><rect x="200" y="48" width="90" height="100" rx="6" fill="#1b2355"/><rect x="206" y="54" width="78" height="52" rx="4" fill="#e0679a"/><text x="207" y="119" font-size="8" fill="#fff" font-family="Inter,sans-serif">Watch</text><rect x="207" y="125" width="36" height="4" rx="2" fill="#4a548f"/><rect x="207" y="133" width="76" height="11" rx="5" fill="#4f6bf5"/><text x="226" y="141" font-size="6.5" fill="#fff" font-family="Inter,sans-serif">Add to cart</text><path d="M38 88v-8a15 15 0 0 1 30 0v8" fill="none" stroke="#fff" stroke-width="4"/><path d="M123 90l14-16 12 10 18 4v7h-44z" fill="#fff"/><circle cx="245" cy="80" r="15" fill="none" stroke="#fff" stroke-width="4"/><path d="M245 72v8l6 4" stroke="#fff" stroke-width="2" fill="none"/><rect x="232" y="154" width="62" height="12" rx="6" fill="#000a"/><text x="242" y="163" font-size="7" fill="#dfe2ff" font-family="Inter,sans-serif">Illustration</text></svg><h3>Multi-Vendor Marketplace</h3><p class="m">2025. E-commerce platform with authentication, role-based access, vendor products, Stripe payments and orders. Next.js, React, Node.js, Express, PostgreSQL, Prisma.</p></article>
+<article class="card rv"><svg class="shot" viewBox="0 0 300 170" role="img" aria-label="Illustration: Leaf disease detection"><rect x="0" y="0" width="300" height="170" rx="8" fill="#10163a"/><rect x="0" y="0" width="300" height="20" rx="0" fill="#1b2355"/><circle cx="10" cy="10" r="2.5" fill="#ff5f57"/><circle cx="19" cy="10" r="2.5" fill="#febc2e"/><circle cx="28" cy="10" r="2.5" fill="#28c840"/><text x="44" y="13" font-size="8" fill="#c9ceff" font-family="Inter,sans-serif">Leaf disease detection</text><rect x="8" y="28" width="140" height="134" rx="8" fill="#152046"/><path d="M78 40C128 62 132 122 78 150C24 122 28 62 78 40Z" fill="#3f9e4f"/><path d="M78 150V52M78 80l24-16M78 104l-28-18M78 124l24-16" stroke="#bfe8b0" fill="none" stroke-width="2"/><circle cx="96" cy="94" r="8" fill="#8a5a22"/><circle cx="60" cy="112" r="5" fill="#8a5a22"/><rect x="82" y="80" width="30" height="28" fill="none" stroke="#ffd34d" stroke-width="2" class="flow"/><rect x="156" y="28" width="136" height="62" rx="8" fill="#1b2355"/><text x="166" y="44" font-size="9" fill="#fff" font-family="Inter,sans-serif">Detection result</text><text x="166" y="58" font-size="7" fill="#ffd34d" font-family="Inter,sans-serif">Tomato leaf: disease found</text><text x="166" y="72" font-size="7" fill="#7fe39a" font-family="Inter,sans-serif">Test accuracy 99.11%</text><rect x="166" y="78" width="116" height="4" rx="2" fill="#2e3872"/><rect x="166" y="78" width="115" height="4" rx="2" fill="#7fe39a"/><rect x="156" y="96" width="136" height="52" rx="8" fill="#2b2470"/><text x="166" y="110" font-size="7.5" fill="#cfc2ff" font-family="Inter,sans-serif">AI assistant (in progress)</text><text x="166" y="124" font-size="7" fill="#fff" font-family="Inter,sans-serif">Causes and prevention</text><text x="166" y="137" font-size="7" fill="#fff" font-family="Inter,sans-serif">Voice in your language</text><rect x="232" y="154" width="62" height="12" rx="6" fill="#000a"/><text x="242" y="163" font-size="7" fill="#dfe2ff" font-family="Inter,sans-serif">Illustration</text></svg><h3>Tomato Leaf Disease Detection</h3><p class="m">2026. Two-stage CNN trained on 40K+ images, with 99.11% accuracy on 2,914 test images. A multilingual voice assistant for farmers is in progress.</p></article>
+<article class="card rv"><svg class="shot" viewBox="0 0 300 170" role="img" aria-label="Illustration: Mental health monitor"><rect x="0" y="0" width="300" height="170" rx="8" fill="#10163a"/><rect x="0" y="0" width="300" height="20" rx="0" fill="#1b2355"/><circle cx="10" cy="10" r="2.5" fill="#ff5f57"/><circle cx="19" cy="10" r="2.5" fill="#febc2e"/><circle cx="28" cy="10" r="2.5" fill="#28c840"/><text x="44" y="13" font-size="8" fill="#c9ceff" font-family="Inter,sans-serif">Mental health monitor</text><rect x="8" y="28" width="90" height="120" rx="8" fill="#1b2355"/><text x="18" y="43" font-size="9" fill="#fff" font-family="Inter,sans-serif">Survey</text><text x="18" y="62" font-size="7" fill="#aab2e8" font-family="Inter,sans-serif">Sleep</text><rect x="18" y="66" width="70" height="5" rx="2" fill="#2e3872"/><rect x="18" y="66" width="46" height="5" rx="2" fill="#8b6cf6"/><text x="18" y="84" font-size="7" fill="#aab2e8" font-family="Inter,sans-serif">Activity</text><rect x="18" y="88" width="70" height="5" rx="2" fill="#2e3872"/><rect x="18" y="88" width="30" height="5" rx="2" fill="#8b6cf6"/><text x="18" y="106" font-size="7" fill="#aab2e8" font-family="Inter,sans-serif">Mood</text><rect x="18" y="110" width="70" height="5" rx="2" fill="#2e3872"/><rect x="18" y="110" width="55" height="5" rx="2" fill="#8b6cf6"/><text x="18" y="128" font-size="7" fill="#aab2e8" font-family="Inter,sans-serif">Focus</text><rect x="18" y="132" width="70" height="5" rx="2" fill="#2e3872"/><rect x="18" y="132" width="38" height="5" rx="2" fill="#8b6cf6"/><rect x="106" y="28" width="186" height="66" rx="8" fill="#1b2355"/><text x="116" y="42" font-size="8" fill="#fff" font-family="Inter,sans-serif">Behavior signals</text><path class="flow" d="M116 74H148L160 54L176 86L192 62L208 78L222 70H282" fill="none" stroke="#7fb0ff" stroke-width="2.5"/><rect x="106" y="100" width="60" height="48" rx="8" fill="#1b2355"/><circle cx="136" cy="118" r="10" fill="none" stroke="#f08a5d" stroke-width="4" class="pulse"/><text x="124.6" y="141" font-size="7" fill="#fff" font-family="Inter,sans-serif">Stress</text><rect x="169" y="100" width="60" height="48" rx="8" fill="#1b2355"/><circle cx="199" cy="118" r="10" fill="none" stroke="#e0679a" stroke-width="4" class="pulse"/><text x="185.7" y="141" font-size="7" fill="#fff" font-family="Inter,sans-serif">Anxiety</text><rect x="232" y="100" width="60" height="48" rx="8" fill="#1b2355"/><circle cx="262" cy="118" r="10" fill="none" stroke="#8b6cf6" stroke-width="4" class="pulse"/><text x="243.0" y="141" font-size="7" fill="#fff" font-family="Inter,sans-serif">Depression</text><rect x="232" y="154" width="62" height="12" rx="6" fill="#000a"/><text x="242" y="163" font-size="7" fill="#dfe2ff" font-family="Inter,sans-serif">Illustration</text></svg><h3>AI Mental Health Monitoring</h3><p class="m">2024. Classifies stress, anxiety and depression levels from behavioral and survey data, with 0.87 classification accuracy.</p></article>
+</div></div></section>
+
+<section class="w"><p class="tag">Experience and education</p><h2>Where I’ve learned</h2><div class="g3">
+<div class="card rv"><h3>Full Stack Web Developer Intern</h3><p class="tag">Engineers World, Feb – Aug 2025</p><p class="m">Built backend APIs and frontend integration, and tested REST endpoints with Postman and Thunder Client.</p></div>
+<div class="card rv"><h3>Machine Learning Intern</h3><p class="tag">CHI, MRIIRS, Jun – Jul 2025</p><p class="m">U-Net/CNN with MedSAM for tumor segmentation on 780 MRI images: 0.808 validation IoU, 87.7% pixel accuracy. Also a Data Science &amp; ML intern at YBI Foundation.</p></div>
+<div class="card rv"><h3>B.Tech CSE, CGPA 6.7</h3><p class="tag">MRIIRS, 2023 – 2027</p><p class="m">Intermediate 96.1%, Tirumala Junior College (2023). Secondary 99%, Sri Chaitanya (2021).</p></div></div></section>
+
+<section class="alt" id="contact"><div class="w g3">
+<div class="rv"><p class="tag">Let’s work together</p><h2>Have a role in mind?</h2><a class="btn fill" href="mailto:sriharibheemavarapu01@gmail.com">Get in touch ↗</a></div>
+<div class="card rv"><h3>Research papers</h3><p class="m">AI-based mental health assessment.<br>Medical image segmentation using U-Net and MedSAM.</p></div>
+<div class="links rv"><p class="tag">Reach me</p><a href="mailto:sriharibheemavarapu01@gmail.com">✉ sriharibheemavarapu01@gmail.com</a><a href="tel:+919398976458">☎ +91 93989 76458</a><a href="https://linkedin.com/in/sriharibheemavarapu" target="_blank" rel="noopener">in&nbsp; LinkedIn profile</a><a>⚲ Andhra Pradesh, India</a></div></div></section>
+<footer class="w m" style="padding-top:20px;padding-bottom:20px">© 2026 Bheemavarapu Srihari. Speaks Telugu, English and Hindi.</footer>
+
+<script>
+const d=document.documentElement,t=document.getElementById('theme');
+function set(m){d.dataset.theme=m;t.textContent=m==='light'?'Dark theme':'Light theme'}
+let s;try{s=localStorage.getItem('pf-theme')}catch(e){}
+set(s||d.dataset.theme||'dark');
+t.onclick=()=>{const m=d.dataset.theme==='light'?'dark':'light';set(m);try{localStorage.setItem('pf-theme',m)}catch(e){}};
+const groups=[[['Python',2],['Machine learning',2],['JavaScript',1]],[['React.js',1],['Next.js',1],['Node.js',1]],[['Express & REST APIs',1],['PostgreSQL & Prisma',1],['HTML & CSS',1]]];
+document.getElementById('bars').innerHTML=groups.map(g=>'<div>'+g.map(([n,c])=>{const v=Math.round(c/3*100);return `<div class="skill"><p>${n}<span>${v}% (${c} of 3)</span></p><div class="bar"><i style="--v:${v}%"></i></div></div>`}).join('')+'</div>').join('');
+const txt="const developer = {\n  name: 'Srihari',\n  role: 'Web Developer',\n  skills: ['JavaScript',\n    'React', 'Node.js'],\n  goal: 'Reliable apps'\n};",c=document.getElementById('code');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)c.textContent=txt;else{let i=0;const k=setInterval(()=>{c.textContent=txt.slice(0,++i);if(i>=txt.length)clearInterval(k)},35)}
+if('IntersectionObserver'in window){d.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>o.observe(e))}else document.getElementById('bars').classList.add('on');
+</script>
+</body>
+</html>
